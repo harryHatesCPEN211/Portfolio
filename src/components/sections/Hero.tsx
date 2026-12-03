@@ -95,9 +95,9 @@ export function Hero() {
             {...fadeUp(0.35)}
             className="text-gray-300 max-w-md leading-relaxed mb-10 text-base"
           >
-            Hey, I&apos;m Harry, a fourth-year EE student at UBC. I&apos;m super into hardware and PCB design, and I love taking projects from the &ldquo;staring at datasheets for hours&rdquo; phase all the way to building electronics that actually work.
+            Hey, I&apos;m Harry, a fourth-year EE student at UBC. I&apos;m on co-op at Noram Electrolysis Systems doing electrical and instrumentation work on chemical process skids: I write the PLC code and HMI, then spend a couple of days at the panel with a meter proving it does what the drawings say it does.
             <br /><br />
-            Right now I&apos;m on co-op at Noram Electrolysis Systems doing electrical and instrumentation work on chemical process skids. I write the PLC code and HMI, then spend a couple of days at the panel with a meter proving it does what the drawings say it does.
+            Before that I came up through hardware, and I still love taking a project from the &ldquo;staring at datasheets for hours&rdquo; phase all the way to electronics that actually work.
             <br /><br />
             I can also change your light-bulb too, if you asked me nicely.
           </motion.p>

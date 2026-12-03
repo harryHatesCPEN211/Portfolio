@@ -81,9 +81,12 @@ export function Contact() {
               <SectionHeader label="Contact" title="Let's work together" number="04" className="text-center lg:text-left" />
 
               <p className="text-gray-300 leading-relaxed mb-10 -mt-4">
-                I&apos;m currently open to co-op and full-time roles in embedded
-                systems, hardware engineering, and robotics. If you have a project
-                or opportunity, I&apos;d love to hear about it.
+                I&apos;m looking for a 12 to 16-month co-op starting May 2027 in
+                industrial controls and automation: PLC and HMI development,
+                instrumentation, control panel design, and commissioning. Embedded
+                and hardware work interests me too. Happy to relocate, including
+                abroad. If you have a project or opportunity, I&apos;d love to hear
+                about it.
               </p>
 
               <ul className="space-y-6 text-center lg:text-left" role="list">
@@ -224,8 +227,8 @@ export function Contact() {
           className="lg:block"
         >
           <img
-            src="/images/projects/thumbs_up.jpg"
-            alt="Harry giving a thumbs up"
+            src="/images/panorama_me.jpeg"
+            alt="Harry Nguyen"
             className="w-full h-80 sm:h-96 lg:h-[520px] lg:w-auto object-contain rounded-xl"
           />
         </motion.div>
