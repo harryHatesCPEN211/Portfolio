@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { Button } from "@/components/ui/Button";
 
 const EASE = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
@@ -14,7 +13,7 @@ export function About() {
       className="relative py-32 px-6 lg:px-12 border-t border-border overflow-hidden"
       aria-label="About"
     >
-      {/* Background — flipped so Harry is on the left, open vista on the right */}
+      {/* Background */}
       <div className="absolute inset-0 -z-10">
         <div
           className="absolute inset-0 [background-position:75%_40%] md:[background-position:center_40%]"
@@ -40,7 +39,7 @@ export function About() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
 
-          {/* Left — quote, education, stats */}
+          {/* Left — quote + current role card */}
           <div className="space-y-6">
 
             <motion.blockquote
@@ -56,12 +55,35 @@ export function About() {
               </p>
             </motion.blockquote>
 
-            {/* Education card */}
+            {/* Current role card */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.1, ease: EASE }}
+              className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card p-4 flex items-center gap-4"
+            >
+              <div className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-md bg-accent/20 border border-accent-light/20">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-accent-light">
+                  <path fillRule="evenodd" d="M14.615 1.595a.75.75 0 01.359.852L12.982 9.75h7.268a.75.75 0 01.548 1.262l-10.5 11.25a.75.75 0 01-1.272-.71l1.992-7.302H3.268a.75.75 0 01-.548-1.262l10.5-11.25a.75.75 0 01.913-.143z" clipRule="evenodd" />
+                </svg>
+              </div>
+              <div>
+                <p className="text-sm font-mono text-cream leading-snug">
+                  Noram Electrolysis Systems
+                </p>
+                <p className="text-xs font-mono text-gray-400 mt-0.5">
+                  Electrical &amp; Instrumentation Co-op · Richmond, BC · 2026–2027
+                </p>
+              </div>
+            </motion.div>
+
+            {/* UBC card */}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.6, delay: 0.2, ease: EASE }}
               className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card p-4 flex items-center gap-4"
             >
               <div className="relative w-10 h-10 flex-shrink-0">
@@ -84,71 +106,25 @@ export function About() {
               </div>
             </motion.div>
 
-            {/* Focus + status */}
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.6, delay: 0.12, ease: EASE }}
-              className="grid grid-cols-2 gap-4"
-            >
-              <div className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card px-4 py-3">
-                <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-gray-500 mb-2">Focus</p>
-                <ul className="space-y-1 text-xs font-mono text-gray-300">
-                  <li>Industrial Controls</li>
-                  <li>PLC &amp; HMI Development</li>
-                  <li>Hardware Design</li>
-                </ul>
-              </div>
-              <div className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card px-4 py-3">
-                <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-gray-500 mb-2">Status</p>
-                <span className="inline-flex items-center gap-2 text-xs font-mono text-accent-light">
-                  <span className="w-2 h-2 rounded-full bg-accent-light animate-pulse flex-shrink-0" />
-                  Seeking co-op · May 2027
-                </span>
-              </div>
-            </motion.div>
-
-            {/* Stat pills */}
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.6, delay: 0.15, ease: EASE }}
-              className="grid grid-cols-2 gap-4"
-            >
-              {[
-                { value: "96", label: "I/O channels commissioned" },
-                { value: "2+", label: "Years in Altium" },
-                { value: "Too many", label: "Hours staring at datasheets" },
-                { value: "*sigh*", label: "Money spent at DigiKey" },
-                { value: "190", label: "FAT checks executed" },
-              ].map((f) => (
-                <div
-                  key={f.label}
-                  className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card p-4"
-                >
-                  <p className="text-2xl font-serif italic text-cream mb-0.5">{f.value}</p>
-                  <p className="text-xs font-mono text-gray-400 tracking-wide">{f.label}</p>
-                </div>
-              ))}
-            </motion.div>
           </div>
 
-          {/* Right — bio, focus, status, download */}
+          {/* Right — bio */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7, delay: 0.1, ease: EASE }}
-            className="space-y-6 lg:pt-52"
           >
-            <div className="space-y-4 text-gray-200 leading-relaxed">
-              <p>
-                My sweet spot is owning a system end to end: taking a process from P&amp;IDs and schematics to PLC code, an HMI an operator can actually use, and a control panel tested point by point before it ships. I don&apos;t just write logic—I prove it. Whether I&apos;m tracing a comms failure back to an unset controller clock, injecting 4-20&nbsp;mA to verify an analog loop, or building the interlock matrix that stops two controllers fighting each other, making systems behave in the real world is what I do best.
-              </p>
-            </div>
-
+            <p className="text-gray-200 leading-relaxed">
+              My sweet spot is owning a system end to end: taking a process from
+              P&amp;IDs and schematics to PLC code, an HMI an operator can actually
+              use, and a control panel tested point by point before it ships. I
+              don&apos;t just write logic—I prove it. Whether I&apos;m tracing a comms
+              failure back to an unset controller clock, injecting 4-20&nbsp;mA to
+              verify an analog loop, or building the interlock matrix that stops
+              two controllers fighting each other, making systems behave in the
+              real world is what I do best.
+            </p>
           </motion.div>
 
         </div>
