@@ -32,7 +32,7 @@ export function Skills() {
       {/* Altium screenshot background */}
       <div className="absolute inset-0 -z-10">
         <Image
-          src="/images/altium-bg.png"
+          src="/images/TIA_Portal_754x400.png"
           alt=""
           fill
           className="object-cover object-center"
