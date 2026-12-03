@@ -72,7 +72,7 @@ export function Hero() {
 
           <motion.div {...fadeUp(0.1)} className="mb-6">
             <p className="text-xs font-mono tracking-[0.25em] uppercase text-accent-light">
-              3rd-year Electrical Engineering Student
+              4th-year Electrical Engineering Student
             </p>
             <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-gray-500 mt-1 flex items-center gap-1.5 justify-center md:justify-start">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-2.5 h-2.5 flex-shrink-0">
@@ -95,7 +95,9 @@ export function Hero() {
             {...fadeUp(0.35)}
             className="text-gray-300 max-w-md leading-relaxed mb-10 text-base"
           >
-            Hey, I&apos;m Harry, a third-year EE student at UBC. I&apos;m super into hardware and PCB design, and I love taking projects from the &ldquo;staring at datasheets for hours&rdquo; phase all the way to building electronics that actually work.
+            Hey, I&apos;m Harry, a fourth-year EE student at UBC. I&apos;m super into hardware and PCB design, and I love taking projects from the &ldquo;staring at datasheets for hours&rdquo; phase all the way to building electronics that actually work.
+            <br /><br />
+            Right now I&apos;m on co-op at Noram Electrolysis Systems doing electrical and instrumentation work on chemical process skids. I write the PLC code and HMI, then spend a couple of days at the panel with a meter proving it does what the drawings say it does.
             <br /><br />
             I can also change your light-bulb too, if you asked me nicely.
           </motion.p>
@@ -131,7 +133,7 @@ export function Hero() {
             <div className="absolute -inset-1 rounded-xl bg-gradient-to-br from-accent-light/60 to-accent/30" />
             <div className="relative w-full h-full rounded-xl overflow-hidden">
               <Image
-                src="/images/projects/new_pfp.JPG"
+                src="/images/profile.jpg"
                 alt="Harry Nguyen"
                 fill
                 className="object-cover"
