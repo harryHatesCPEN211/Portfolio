@@ -45,7 +45,7 @@ export function Resume() {
                 <p className="text-xs font-mono tracking-[0.2em] uppercase text-gray-500 mb-3">Status</p>
                 <span className="inline-flex items-center gap-2 text-sm font-mono text-accent-light">
                   <span className="w-2 h-2 rounded-full bg-accent-light animate-pulse" />
-                  Open to opportunities
+                  Seeking co-op · May 2027
                 </span>
               </div>
             </div>

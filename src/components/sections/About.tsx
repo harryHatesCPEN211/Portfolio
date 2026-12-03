@@ -79,7 +79,7 @@ export function About() {
                   University of British Columbia
                 </p>
                 <p className="text-xs font-mono text-gray-400 mt-0.5">
-                  BASc Electrical Engineering · 2023–2027
+                  BASc Electrical Engineering · 2023–2029
                 </p>
               </div>
             </motion.div>
@@ -95,16 +95,16 @@ export function About() {
               <div className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card px-4 py-3">
                 <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-gray-500 mb-2">Focus</p>
                 <ul className="space-y-1 text-xs font-mono text-gray-300">
-                  <li>PCB Design</li>
-                  <li>Circuit Analysis</li>
-                  <li>Power Electronics</li>
+                  <li>Industrial Controls</li>
+                  <li>PLC &amp; HMI Development</li>
+                  <li>Hardware Design</li>
                 </ul>
               </div>
               <div className="bg-black/40 backdrop-blur-sm border border-white/10 rounded-card px-4 py-3">
                 <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-gray-500 mb-2">Status</p>
                 <span className="inline-flex items-center gap-2 text-xs font-mono text-accent-light">
                   <span className="w-2 h-2 rounded-full bg-accent-light animate-pulse flex-shrink-0" />
-                  Open to opportunities
+                  Seeking co-op · May 2027
                 </span>
               </div>
             </motion.div>
@@ -118,10 +118,11 @@ export function About() {
               className="grid grid-cols-2 gap-4"
             >
               {[
-                { value: "4", label: "Hardware projects" },
+                { value: "96", label: "I/O channels commissioned" },
                 { value: "2+", label: "Years in Altium" },
                 { value: "Too many", label: "Hours staring at datasheets" },
                 { value: "*sigh*", label: "Money spent at DigiKey" },
+                { value: "190", label: "FAT checks executed" },
               ].map((f) => (
                 <div
                   key={f.label}
@@ -144,7 +145,7 @@ export function About() {
           >
             <div className="space-y-4 text-gray-200 leading-relaxed">
               <p>
-                My sweet spot is owning the entire circuit lifecycle: taking a concept from LTspice and Altium layouts all the way to a fully tested, multi-layer board. I don&apos;t just route traces—I engineer around physical limits. Whether I&apos;m isolating a noisy power rail, tuning gate driver dead-time to prevent shoot-through, or packaging it all into a tight form factor, solving complex problems within physical constraints is what I do best.
+                My sweet spot is owning a system end to end: taking a process from P&amp;IDs and schematics to PLC code, an HMI an operator can actually use, and a control panel tested point by point before it ships. I don&apos;t just write logic—I prove it. Whether I&apos;m tracing a comms failure back to an unset controller clock, injecting 4-20&nbsp;mA to verify an analog loop, or building the interlock matrix that stops two controllers fighting each other, making systems behave in the real world is what I do best.
               </p>
             </div>
 
