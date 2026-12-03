@@ -108,7 +108,7 @@ export function Hero() {
               View Projects
             </Button>
             <Button
-              href="/COOP_resume_revision_v2.pdf"
+              href="/Harry_Nguyen_Resume.pdf"
               variant="fill"
               size="lg"
               external
