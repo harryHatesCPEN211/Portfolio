@@ -4,23 +4,6 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { skillCategories } from "@/data/skills";
-import { cn } from "@/lib/utils";
-
-function ProficiencyDots({ level }: { level: number }) {
-  return (
-    <div className="flex gap-1" aria-label={`Proficiency: ${level} out of 5`}>
-      {Array.from({ length: 5 }).map((_, i) => (
-        <span
-          key={i}
-          className={cn(
-            "block w-1.5 h-1.5 rounded-full transition-colors",
-            i < level ? "bg-accent-light" : "bg-white/10 border border-white/20"
-          )}
-        />
-      ))}
-    </div>
-  );
-}
 
 export function Skills() {
   return (
@@ -29,7 +12,7 @@ export function Skills() {
       className="relative py-32 px-6 lg:px-12 border-t border-border overflow-hidden"
       aria-label="Skills"
     >
-      {/* Altium screenshot background */}
+      {/* TIA Portal screenshot background */}
       <div className="absolute inset-0 -z-10">
         <Image
           src="/images/TIA_Portal_754x400.png"
@@ -45,7 +28,7 @@ export function Skills() {
       <div className="max-w-7xl mx-auto">
         <SectionHeader label="Skills" title="What I work with" number="02" />
 
-        {/* Cards — glass style so the PCB bleeds through */}
+        {/* Cards — glass style so the background bleeds through */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {skillCategories.map((category, ci) => (
             <motion.div
@@ -76,29 +59,15 @@ export function Skills() {
                       delay: ci * 0.1 + si * 0.05,
                       ease: "easeOut",
                     }}
-                    className="flex items-center justify-between gap-4"
+                    className="text-sm font-mono text-gray-200"
                   >
-                    <span className="text-sm font-mono text-gray-200">
-                      {skill.name}
-                    </span>
-                    <ProficiencyDots level={skill.level} />
+                    {skill.name}
                   </motion.li>
                 ))}
               </ul>
             </motion.div>
           ))}
         </div>
-
-        {/* Disclaimer */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-xs font-mono text-gray-500 text-center mt-8"
-        >
-          Dots indicate relative proficiency — 5 = primary tool, 1 = familiar
-        </motion.p>
       </div>
     </section>
   );
